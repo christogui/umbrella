@@ -25,20 +25,15 @@
 
 var FBSDKShareOpenGraphValueContainer = require('./FBSDKShareOpenGraphValueContainer.ios.js');
 
-/*
+/**
  * Represents an open graph action.
  */
 class FBSDKShareOpenGraphAction extends FBSDKShareOpenGraphValueContainer {
-  /*
+  /**
    * The action type.
    */
   actionType: string;
 
-  /*
-   * Constructs a new open graph action.
-   *
-   * @param (string) actionType - The action type.
-   */
   constructor(actionType: string) {
     super(null);
     this.actionType = actionType;
